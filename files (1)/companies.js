@@ -9,7 +9,7 @@
    Значения в fit совпадают по написанию со списками в script.js.
    ============================================================ */
 
-const COMPANIES = [
+window.COMPANIES = [
   {
     name: "Зёрна",
     sphere: "кофейня",
@@ -893,4 +893,4 @@ const COMPANIES = [
 ];
 
 /* делаем базу доступной для script.js */
-if (typeof module !== "undefined") { module.exports = COMPANIES; }
+
