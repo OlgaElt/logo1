@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Типографический бриф · разработка логотипа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+
+    <!-- Шапка чата -->
+    <header class="chat-head">
+      <div class="chat-head__id">
+        <div class="avatar" id="avatar">З</div>
+        <div class="chat-head__meta">
+          <span class="chat-head__name" id="clientName">Заказчик</span>
+          <span class="chat-head__status" id="clientStatus">на связи</span>
+        </div>
+      </div>
+      <div class="chat-head__brand">
+        <span class="brand-mark">Модуль 12</span>
+        <span class="brand-sub">Wordmark&nbsp;/&nbsp;Lettermark</span>
+      </div>
+    </header>
+
+    <!-- Прогресс собранных пунктов -->
+    <div class="progress" id="progressWrap" hidden>
+      <div class="progress__bar"><span class="progress__fill" id="progressFill"></span></div>
+      <span class="progress__count" id="progressCount">0 / 6</span>
+    </div>
+
+    <!-- Лента сообщений -->
+    <section class="messages" id="messages" aria-live="polite"></section>
+
+    <!-- Нижняя панель: вопросы / действия -->
+    <footer class="composer" id="composer">
+      <div class="composer__hint" id="composerHint">Выберите вопрос, чтобы продолжить интервью</div>
+      <div class="chips" id="chips"></div>
+    </footer>
+
+  </main>
+
+  <script src="companies.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
